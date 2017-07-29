@@ -1,4 +1,4 @@
-Edit src/CMakeLists.txt
+**Edit src/CMakeLists.txt**
 
 You should find the line:
 
